@@ -22,11 +22,21 @@
 <p><h3>Exécution des commandes de manipulation de table HBase</h3></p>
 <ol>
 <li>Création de la table users</li>
+<br/>
 <img src="captures/tableUsers.png">
 <br/>
 <li>Insertion d'un premier utilisateur (user1)</li>
+<br/>
 <img src="captures/insertionUser1.png">
 <br/>
 <img src="captures/interfaceWebTable.png">
+<br/>
+<li>Insertion d'un 2e utilisateur (user2)</li>
+<br/>
+<img src="captures/2euser.png">
+<br/>
+<img src="captures/interfaceWebTable.png">
+<br/>
+<img src="captures/lesusers.png">
 </ol>
 </ol>
