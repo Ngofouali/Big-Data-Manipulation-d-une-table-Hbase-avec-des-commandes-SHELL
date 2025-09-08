@@ -35,8 +35,6 @@
 <br/>
 <img src="captures/2euser.png">
 <br/>
-<img src="captures/interfaceWebTable.png">
-<br/>
 <img src="captures/lesusers.png">
 </ol>
 </ol>
