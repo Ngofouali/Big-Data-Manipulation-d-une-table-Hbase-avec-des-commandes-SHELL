@@ -36,5 +36,13 @@
 <img src="captures/2euser.png">
 <br/>
 <img src="captures/lesusers.png">
+<br/>
+<li>Récupération d'une ligne</li>
+<br/>
+<img src="captures/recuperationUneLigne.png">
+<br/>
+<li>Scan complet de la table</li>
+<br/>
+<img src="captures/touslesusers.png">
 </ol>
 </ol>
